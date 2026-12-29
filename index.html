@@ -39,6 +39,16 @@ body{
   flex-direction:column;
 }
 
+main{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+}
+
+#mainContent{
+  flex:1;
+}
+
 button{font:inherit;cursor:pointer}
 
 .hidden{display:none!important}
@@ -1628,12 +1638,13 @@ button{font:inherit;cursor:pointer}
 /* RESPONSIVE */
 
 @media(max-width:760px){
-  .hero{min-height:520px}
+  .hero{min-height:450px;padding:40px 0}
   .hero h1{font-size:clamp(56px,14vw,105px)}
   .hero-bottom{flex-wrap:wrap;gap:20px}
+  .hero-description{font-size:13px;margin-top:20px}
   .content-section{padding:70px 0}
-  .gift-section{padding:75px 16px}
-  .gift{transform:scale(.85);margin-top:40px}
+  .gift-section{padding:50px 16px}
+  .gift{transform:scale(.85);margin-top:30px}
   .cake-layout{grid-template-columns:1fr;gap:25px}
   .cake-copy{margin:auto;text-align:center}
   .cake-copy .wish-input{margin-left:auto;margin-right:auto}
@@ -1646,7 +1657,7 @@ button{font:inherit;cursor:pointer}
   .podium-section{padding:70px 16px}
   .champion{font-size:clamp(38px,11vw,60px)}
   .header-label{display:none}
-  .start-area{padding:30px 14px}
+  .start-area{padding:25px 14px}
   .button{padding:14px 20px;font-size:15px}
   .start-status{font-size:20px}
   .light-box{padding:10px 15px}
@@ -1654,15 +1665,16 @@ button{font:inherit;cursor:pointer}
   .final-screen h1{font-size:clamp(40px,9vw,70px);line-height:1.1}
   .final-screen p{font-size:14px}
   .champion-caption{font-size:10px}
+  .footer{padding:15px}
 }
 
 @media(max-width:420px){
   .container{width:calc(100% - 32px)}
   .header{height:64px;padding:0 14px}
   .brand{font-size:21px}
-  .hero-content{width:calc(100% - 36px);padding:60px 0}
+  .hero-content{width:calc(100% - 36px);padding:40px 0}
   .hero h1{font-size:clamp(48px,15vw,65px)}
-  .hero-description{font-size:13px}
+  .hero-description{font-size:12px;margin-top:15px}
   .hero-number strong{font-size:24px}
   .gift{transform:scale(.7)}
   .cake-plate{width:275px}
@@ -1686,6 +1698,9 @@ button{font:inherit;cursor:pointer}
   .final-screen .button{padding:12px 18px;font-size:14px}
   .champion{font-size:clamp(28px,8vw,45px)}
   .champion-caption{font-size:9px;letter-spacing:2px}
+  .hero{min-height:400px}
+  .start-area{padding:20px 12px}
+  .start-title{font-size:10px}
 }
 </style>
 </head>
